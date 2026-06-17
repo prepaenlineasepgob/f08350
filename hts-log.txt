@@ -1,0 +1,41 @@
+HTTrack3.49-2+htsswf+htsjava launched on Wed, 25 Mar 2026 00:15:18 at https://prepaenlinea.sep.gob.mx/validacion/?tipo=5&subtipo=0&folio=0&id=21874673 +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F  -%F  -%l "en, *" https://prepaenlinea.sep.gob.mx/validacion/?tipo=5&subtipo=0&folio=0&id=21874673 -O1 "C:\My Web Sites\PREPAENLINEA" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+00:15:31	Error: 	"Forbidden" (403) at link https://kit.fontawesome.com/90f9d785fc.js?ver=6.4.1 (from https://prepaenlinea.sep.gob.mx/validacion/?tipo=5&subtipo=0&folio=0&id=21874673)
+00:15:31	Error: 	"Not Found" (404) at link https://prepaenlinea.sep.gob.mx/validacion/webfonts/fa-brands-400.eot (from https://prepaenlinea.sep.gob.mx/validacion/css/all.css?v=1773906391)
+00:15:31	Error: 	"Not Found" (404) at link https://prepaenlinea.sep.gob.mx/validacion/webfonts/fa-brands-400.eot? (from https://prepaenlinea.sep.gob.mx/validacion/css/all.css?v=1773906391)
+00:15:31	Error: 	"Not Found" (404) at link https://prepaenlinea.sep.gob.mx/validacion/webfonts/fa-brands-400.woff2 (from https://prepaenlinea.sep.gob.mx/validacion/css/all.css?v=1773906391)
+00:15:31	Error: 	"Not Found" (404) at link https://prepaenlinea.sep.gob.mx/validacion/webfonts/fa-brands-400.woff (from https://prepaenlinea.sep.gob.mx/validacion/css/all.css?v=1773906391)
+00:15:31	Error: 	"Not Found" (404) at link https://prepaenlinea.sep.gob.mx/validacion/webfonts/fa-brands-400.ttf (from https://prepaenlinea.sep.gob.mx/validacion/css/all.css?v=1773906391)
+00:15:31	Error: 	"Not Found" (404) at link https://prepaenlinea.sep.gob.mx/validacion/webfonts/fa-brands-400.svg (from https://prepaenlinea.sep.gob.mx/validacion/css/all.css?v=1773906391)
+00:15:31	Error: 	"Not Found" (404) at link https://prepaenlinea.sep.gob.mx/validacion/webfonts/fa-duotone-900.eot (from https://prepaenlinea.sep.gob.mx/validacion/css/all.css?v=1773906391)
+00:15:31	Error: 	"Not Found" (404) at link https://prepaenlinea.sep.gob.mx/validacion/webfonts/fa-duotone-900.eot? (from https://prepaenlinea.sep.gob.mx/validacion/css/all.css?v=1773906391)
+00:15:31	Error: 	"Not Found" (404) at link https://prepaenlinea.sep.gob.mx/validacion/webfonts/fa-duotone-900.woff2 (from https://prepaenlinea.sep.gob.mx/validacion/css/all.css?v=1773906391)
+00:15:31	Error: 	"Not Found" (404) at link https://prepaenlinea.sep.gob.mx/validacion/webfonts/fa-duotone-900.woff (from https://prepaenlinea.sep.gob.mx/validacion/css/all.css?v=1773906391)
+00:15:31	Error: 	"Not Found" (404) at link https://prepaenlinea.sep.gob.mx/validacion/webfonts/fa-duotone-900.ttf (from https://prepaenlinea.sep.gob.mx/validacion/css/all.css?v=1773906391)
+00:15:31	Error: 	"Not Found" (404) at link https://prepaenlinea.sep.gob.mx/validacion/webfonts/fa-duotone-900.svg (from https://prepaenlinea.sep.gob.mx/validacion/css/all.css?v=1773906391)
+00:15:31	Error: 	"Not Found" (404) at link https://prepaenlinea.sep.gob.mx/validacion/webfonts/fa-light-300.eot (from https://prepaenlinea.sep.gob.mx/validacion/css/all.css?v=1773906391)
+00:15:31	Error: 	"Not Found" (404) at link https://prepaenlinea.sep.gob.mx/validacion/webfonts/fa-light-300.eot? (from https://prepaenlinea.sep.gob.mx/validacion/css/all.css?v=1773906391)
+00:15:31	Error: 	"Not Found" (404) at link https://prepaenlinea.sep.gob.mx/validacion/webfonts/fa-light-300.woff2 (from https://prepaenlinea.sep.gob.mx/validacion/css/all.css?v=1773906391)
+00:15:31	Error: 	"Not Found" (404) at link https://prepaenlinea.sep.gob.mx/validacion/webfonts/fa-light-300.woff (from https://prepaenlinea.sep.gob.mx/validacion/css/all.css?v=1773906391)
+00:15:31	Error: 	"Not Found" (404) at link https://prepaenlinea.sep.gob.mx/validacion/webfonts/fa-light-300.ttf (from https://prepaenlinea.sep.gob.mx/validacion/css/all.css?v=1773906391)
+00:15:31	Error: 	"Not Found" (404) at link https://prepaenlinea.sep.gob.mx/validacion/webfonts/fa-light-300.svg (from https://prepaenlinea.sep.gob.mx/validacion/css/all.css?v=1773906391)
+00:15:31	Error: 	"Not Found" (404) at link https://prepaenlinea.sep.gob.mx/validacion/webfonts/fa-regular-400.eot (from https://prepaenlinea.sep.gob.mx/validacion/css/all.css?v=1773906391)
+00:15:31	Error: 	"Not Found" (404) at link https://prepaenlinea.sep.gob.mx/validacion/webfonts/fa-regular-400.eot? (from https://prepaenlinea.sep.gob.mx/validacion/css/all.css?v=1773906391)
+00:15:31	Error: 	"Not Found" (404) at link https://prepaenlinea.sep.gob.mx/validacion/webfonts/fa-regular-400.woff2 (from https://prepaenlinea.sep.gob.mx/validacion/css/all.css?v=1773906391)
+00:15:31	Error: 	"Not Found" (404) at link https://prepaenlinea.sep.gob.mx/validacion/webfonts/fa-regular-400.woff (from https://prepaenlinea.sep.gob.mx/validacion/css/all.css?v=1773906391)
+00:15:31	Error: 	"Not Found" (404) at link https://prepaenlinea.sep.gob.mx/validacion/webfonts/fa-regular-400.ttf (from https://prepaenlinea.sep.gob.mx/validacion/css/all.css?v=1773906391)
+00:15:31	Error: 	"Not Found" (404) at link https://prepaenlinea.sep.gob.mx/validacion/webfonts/fa-regular-400.svg (from https://prepaenlinea.sep.gob.mx/validacion/css/all.css?v=1773906391)
+00:15:31	Error: 	"Not Found" (404) at link https://prepaenlinea.sep.gob.mx/validacion/webfonts/fa-solid-900.eot (from https://prepaenlinea.sep.gob.mx/validacion/css/all.css?v=1773906391)
+00:15:31	Error: 	"Not Found" (404) at link https://prepaenlinea.sep.gob.mx/validacion/webfonts/fa-solid-900.eot? (from https://prepaenlinea.sep.gob.mx/validacion/css/all.css?v=1773906391)
+00:15:31	Error: 	"Not Found" (404) at link https://prepaenlinea.sep.gob.mx/validacion/webfonts/fa-solid-900.woff (from https://prepaenlinea.sep.gob.mx/validacion/css/all.css?v=1773906391)
+00:15:31	Error: 	"Not Found" (404) at link https://prepaenlinea.sep.gob.mx/validacion/webfonts/fa-solid-900.ttf (from https://prepaenlinea.sep.gob.mx/validacion/css/all.css?v=1773906391)
+00:15:31	Error: 	"Not Found" (404) at link https://prepaenlinea.sep.gob.mx/validacion/webfonts/fa-solid-900.svg (from https://prepaenlinea.sep.gob.mx/validacion/css/all.css?v=1773906391)
+
+HTTrack Website Copier/3.49-2 mirror complete in 13 seconds : 46 links scanned, 15 files written (887598 bytes overall) [368567 bytes received at 28351 bytes/sec], 743011 bytes transferred using HTTP compression in 42 files, ratio 20%, 5.7 requests per connection
+(30 errors, 0 warnings, 0 messages)
